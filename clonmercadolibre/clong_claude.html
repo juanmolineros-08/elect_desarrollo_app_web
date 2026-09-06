@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>MercadoLibre Colombia - Donde comprar y vender de todo</title>
+<meta name="description" content="Clon estructural con HTML5 semántico puro, sin CSS ni JavaScript">
+</head>
+<body bgcolor="#EBEBEB" text="#333333">
+
+<header>
+  <table width="100%" cellpadding="4" cellspacing="0" border="0" bgcolor="#FFE600">
+    <tr>
+      <td width="15%">
+        <a href="/">
+          <font size="6" color="#2D3277"><b>Mercado</b></font><font size="6" color="#FFFFFF"><b>Libre</b></font>
+        </a>
+      </td>
+      <td width="55%">
+        <form action="/buscar" method="get" role="search">
+          <label for="buscador">Buscar productos, marcas y más</label><br>
+          <input type="search" id="buscador" name="q" placeholder="Buscar productos, marcas y más..." size="60" required>
+          <button type="submit">🔍 Buscar</button>
+        </form>
+      </td>
+      <td width="30%" align="right">
+        <font size="2">
+          <a href="/ubicacion">📍 Enviar a Bogotá</a> |
+          <a href="/carrito">🛒 Carrito</a>
+        </font>
+      </td>
+    </tr>
+  </table>
+
+  <table width="100%" cellpadding="6" cellspacing="0" border="0" bgcolor="#2D3277">
+    <tr>
+      <td>
+        <font color="#FFFFFF" size="2">
+          <a href="/login"><font color="#FFFFFF">Ingresa</font></a> |
+          <a href="/registro"><font color="#FFFFFF">Crea tu cuenta</font></a>
+        </font>
+      </td>
+      <td align="right">
+        <nav aria-label="Navegación de usuario">
+          <font color="#FFFFFF" size="2">
+            <a href="/mis-compras"><font color="#FFFFFF">Mis compras</font></a> |
+            <a href="/mercado-play"><font color="#FFFFFF">MercadoPlay</font></a> |
+            <a href="/mercado-puntos"><font color="#FFFFFF">MercadoPuntos</font></a> |
+            <a href="/vender"><font color="#FFFFFF">Vender</font></a> |
+            <a href="/ayuda"><font color="#FFFFFF">Ayuda</font></a>
+          </font>
+        </nav>
+      </td>
+    </tr>
+  </table>
+
+  <nav aria-label="Categorías principales">
+    <table width="100%" cellpadding="6" cellspacing="0" border="0" bgcolor="#FFFFFF">
+      <tr>
+        <td><a href="/categoria/todas"><b>☰ Categorías</b></a></td>
+        <td><a href="/ofertas">Ofertas</a></td>
+        <td><a href="/cupones">Cupones</a></td>
+        <td><a href="/historial">Historial</a></td>
+        <td><a href="/supermercado">Supermercado</a></td>
+        <td><a href="/moda">Moda</a></td>
+        <td><a href="/venta-mayorista">Venta al por Mayor</a></td>
+        <td><a href="/tiendas-oficiales">Tiendas oficiales</a></td>
+        <td><a href="/vende-tu-marca">Vende tu marca</a></td>
+      </tr>
+    </table>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ===================== BANNER PRINCIPAL ===================== -->
+  <section aria-labelledby="banner-principal">
+    <h2 id="banner-principal" hidden>Banner Principal</h2>
+    <center>
+      <table width="100%" cellpadding="0" cellspacing="0" border="1" bordercolor="#CCCCCC">
+        <tr>
+          <td bgcolor="#3483FA" align="center">
+            <a href="/promo/tecnologia">
+              <font color="#FFFFFF" size="5"><b>Tecnología con hasta 30% OFF</b></font><br>
+              <font color="#FFFFFF">Pagando con MercadoPago</font>
+            </a>
+          </td>
+        </tr>
+      </table>
+    </center>
+  </section>
+
+  <!-- ===================== ACCESOS RAPIDOS ===================== -->
+  <section aria-labelledby="accesos-rapidos">
+    <h2 id="accesos-rapidos">Explora estas categorías</h2>
+    <table width="100%" cellpadding="10" cellspacing="10" border="0">
+      <tr align="center">
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/celulares">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_celulares.jpg" alt="Celulares y Teléfonos" width="80" height="80"><br>
+            Celulares y Teléfonos
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/computacion">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_computacion.jpg" alt="Computación" width="80" height="80"><br>
+            Computación
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/electrodomesticos">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_electro.jpg" alt="Electrodomésticos" width="80" height="80"><br>
+            Electrodomésticos
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/moda">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_moda.jpg" alt="Moda" width="80" height="80"><br>
+            Moda
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/hogar-muebles">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_hogar.jpg" alt="Hogar y Muebles" width="80" height="80"><br>
+            Hogar y Muebles
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/deportes">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_deportes.jpg" alt="Deportes y Fitness" width="80" height="80"><br>
+            Deportes y Fitness
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/juguetes">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_juguetes.jpg" alt="Juguetes y Bebés" width="80" height="80"><br>
+            Juguetes y Bebés
+          </a>
+        </td>
+        <td bgcolor="#FFFFFF">
+          <a href="/categoria/vehiculos">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_vehiculos.jpg" alt="Vehículos" width="80" height="80"><br>
+            Vehículos
+          </a>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== OFERTAS DEL DIA ===================== -->
+  <section aria-labelledby="ofertas-dia">
+    <table width="100%" cellpadding="6" cellspacing="0" border="0">
+      <tr>
+        <td>
+          <h2 id="ofertas-dia">Ofertas del día</h2>
+        </td>
+        <td align="right">
+          <a href="/ofertas">Ver todas <b>&gt;</b></a>
+        </td>
+      </tr>
+    </table>
+
+    <table width="100%" cellpadding="10" cellspacing="10" border="0">
+      <tr>
+        <td width="20%" valign="top" bgcolor="#FFFFFF">
+          <article>
+            <a href="/producto/audifonos-bluetooth">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_audifonos.jpg" alt="Audífonos Bluetooth inalámbricos" width="150" height="150">
+              <br>
+              <font size="2">Audífonos Bluetooth Inalámbricos Deportivos</font>
+            </a>
+            <br>
+            <small><s>$120.000</s></small>
+            <br>
+            <font size="4" color="#00A650"><b>$79.900</b></font>
+            <br>
+            <font color="#00A650">34% OFF</font>
+            <br>
+            <small>en 12x $6.658 sin interés</small>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="20%" valign="top" bgcolor="#FFFFFF">
+          <article>
+            <a href="/producto/smartwatch">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_smartwatch.jpg" alt="Smartwatch reloj inteligente" width="150" height="150">
+              <br>
+              <font size="2">Smartwatch Reloj Inteligente Serie 8</font>
+            </a>
+            <br>
+            <small><s>$350.000</s></small>
+            <br>
+            <font size="4" color="#00A650"><b>$249.000</b></font>
+            <br>
+            <font color="#00A650">29% OFF</font>
+            <br>
+            <small>en 12x $20.750 sin interés</small>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="20%" valign="top" bgcolor="#FFFFFF">
+          <article>
+            <a href="/producto/aspiradora-robot">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_aspiradora.jpg" alt="Aspiradora robot inteligente" width="150" height="150">
+              <br>
+              <font size="2">Aspiradora Robot Inteligente Mapeo Láser</font>
+            </a>
+            <br>
+            <small><s>$1.200.000</s></small>
+            <br>
+            <font size="4" color="#00A650"><b>$899.000</b></font>
+            <br>
+            <font color="#00A650">25% OFF</font>
+            <br>
+            <small>en 12x $74.916 sin interés</small>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="20%" valign="top" bgcolor="#FFFFFF">
+          <article>
+            <a href="/producto/cafetera">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_cafetera.jpg" alt="Cafetera espresso automática" width="150" height="150">
+              <br>
+              <font size="2">Cafetera Espresso Automática 20 Bares</font>
+            </a>
+            <br>
+            <small><s>$680.000</s></small>
+            <br>
+            <font size="4" color="#00A650"><b>$499.000</b></font>
+            <br>
+            <font color="#00A650">27% OFF</font>
+            <br>
+            <small>en 12x $41.583 sin interés</small>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="20%" valign="top" bgcolor="#FFFFFF">
+          <article>
+            <a href="/producto/parlante-portatil">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_parlante.jpg" alt="Parlante portátil resistente al agua" width="150" height="150">
+              <br>
+              <font size="2">Parlante Portátil Bluetooth Resistente al Agua</font>
+            </a>
+            <br>
+            <small><s>$220.000</s></small>
+            <br>
+            <font size="4" color="#00A650"><b>$149.900</b></font>
+            <br>
+            <font color="#00A650">32% OFF</font>
+            <br>
+            <small>en 12x $12.492 sin interés</small>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== BANNERS PROMOCIONALES ===================== -->
+  <section aria-labelledby="banners-promo">
+    <h2 id="banners-promo" hidden>Promociones destacadas</h2>
+    <table width="100%" cellpadding="0" cellspacing="10" border="0">
+      <tr>
+        <td width="33%" bgcolor="#FFF159" align="center">
+          <a href="/promo/supermercado">
+            <font size="4"><b>Supermercado</b></font><br>
+            <font size="2">Todo para tu despensa con envío programado</font>
+          </a>
+        </td>
+        <td width="33%" bgcolor="#DFF5FF" align="center">
+          <a href="/promo/moda">
+            <font size="4"><b>Nueva colección</b></font><br>
+            <font size="2">Moda de temporada hasta 40% OFF</font>
+          </a>
+        </td>
+        <td width="33%" bgcolor="#E6E6FA" align="center">
+          <a href="/promo/mercado-credito">
+            <font size="4"><b>Mercado Crédito</b></font><br>
+            <font size="2">Financia tus compras a tu medida</font>
+          </a>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== MAS VENDIDOS ===================== -->
+  <section aria-labelledby="mas-vendidos">
+    <h2 id="mas-vendidos">Más vendidos</h2>
+    <table width="100%" cellpadding="10" cellspacing="10" border="0">
+      <tr>
+        <td width="16%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/camiseta-basica">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_camiseta.jpg" alt="Camiseta básica algodón" width="120" height="120"><br>
+              <font size="2">Camiseta Básica 100% Algodón</font>
+            </a>
+            <br><font color="#00A650"><b>$39.900</b></font>
+          </article>
+        </td>
+        <td width="16%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/tenis-running">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_tenis.jpg" alt="Tenis running unisex" width="120" height="120"><br>
+              <font size="2">Tenis Running Unisex Ultra Livianos</font>
+            </a>
+            <br><font color="#00A650"><b>$159.900</b></font>
+          </article>
+        </td>
+        <td width="16%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/mochila-antirrobo">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_mochila.jpg" alt="Mochila antirrobo con USB" width="120" height="120"><br>
+              <font size="2">Mochila Antirrobo con Puerto USB</font>
+            </a>
+            <br><font color="#00A650"><b>$89.900</b></font>
+          </article>
+        </td>
+        <td width="16%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/licuadora">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_licuadora.jpg" alt="Licuadora de vaso 3 velocidades" width="120" height="120"><br>
+              <font size="2">Licuadora de Vaso 3 Velocidades 700W</font>
+            </a>
+            <br><font color="#00A650"><b>$129.900</b></font>
+          </article>
+        </td>
+        <td width="16%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/silla-gamer">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_silla.jpg" alt="Silla gamer ergonómica reclinable" width="120" height="120"><br>
+              <font size="2">Silla Gamer Ergonómica Reclinable</font>
+            </a>
+            <br><font color="#00A650"><b>$459.900</b></font>
+          </article>
+        </td>
+        <td width="16%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/impresora-multifuncional">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_impresora.jpg" alt="Impresora multifuncional WiFi" width="120" height="120"><br>
+              <font size="2">Impresora Multifuncional WiFi Tinta Continua</font>
+            </a>
+            <br><font color="#00A650"><b>$389.900</b></font>
+          </article>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== RECOMENDADOS PARA TI ===================== -->
+  <section aria-labelledby="recomendados">
+    <h2 id="recomendados">Recomendado para ti</h2>
+    <table width="100%" cellpadding="10" cellspacing="10" border="0">
+      <tr>
+        <td width="25%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/laptop-15">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_laptop.jpg" alt="Laptop 15 pulgadas 16GB RAM" width="150" height="150"><br>
+              <font size="2">Laptop 15.6" Core i5 16GB RAM 512GB SSD</font>
+            </a>
+            <br>
+            <small><s>$3.200.000</s></small>
+            <br>
+            <font color="#00A650" size="4"><b>$2.599.000</b></font>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="25%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/television-55">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_tv.jpg" alt="Televisor 55 pulgadas 4K Smart TV" width="150" height="150"><br>
+              <font size="2">Televisor 55" 4K UHD Smart TV</font>
+            </a>
+            <br>
+            <small><s>$2.100.000</s></small>
+            <br>
+            <font color="#00A650" size="4"><b>$1.699.000</b></font>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="25%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/nevera-no-frost">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_nevera.jpg" alt="Nevera No Frost 400 litros" width="150" height="150"><br>
+              <font size="2">Nevera No Frost 400 Litros Inverter</font>
+            </a>
+            <br>
+            <small><s>$2.800.000</s></small>
+            <br>
+            <font color="#00A650" size="4"><b>$2.199.000</b></font>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+        <td width="25%" valign="top" bgcolor="#FFFFFF" align="center">
+          <article>
+            <a href="/producto/consola-videojuegos">
+              <img src="https://http2.mlstatic.com/D_NQ_NP_2X_consola.jpg" alt="Consola de videojuegos última generación" width="150" height="150"><br>
+              <font size="2">Consola de Videojuegos 1TB Edición Estándar</font>
+            </a>
+            <br>
+            <small><s>$2.500.000</s></small>
+            <br>
+            <font color="#00A650" size="4"><b>$2.099.000</b></font>
+            <br>
+            <font color="#00A650" size="1">✔ Envío gratis</font>
+          </article>
+        </td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== TIENDAS OFICIALES ===================== -->
+  <section aria-labelledby="tiendas-oficiales">
+    <h2 id="tiendas-oficiales">Tiendas oficiales</h2>
+    <table width="100%" cellpadding="10" cellspacing="10" border="0">
+      <tr align="center">
+        <td width="20%" bgcolor="#FFFFFF"><a href="/tienda/samsung"><font size="3"><b>Samsung</b></font></a></td>
+        <td width="20%" bgcolor="#FFFFFF"><a href="/tienda/xiaomi"><font size="3"><b>Xiaomi</b></font></a></td>
+        <td width="20%" bgcolor="#FFFFFF"><a href="/tienda/lg"><font size="3"><b>LG</b></font></a></td>
+        <td width="20%" bgcolor="#FFFFFF"><a href="/tienda/hp"><font size="3"><b>HP</b></font></a></td>
+        <td width="20%" bgcolor="#FFFFFF"><a href="/tienda/nike"><font size="3"><b>Nike</b></font></a></td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- ===================== NOTICIA/MARQUEE INFORMATIVO ===================== -->
+  <section aria-labelledby="anuncio-envios">
+    <h2 id="anuncio-envios" hidden>Anuncio de envíos</h2>
+    <marquee behavior="scroll" direction="left" scrollamount="4" bgcolor="#2D3277">
+      <font color="#FFFFFF">🚚 Envío gratis en compras desde $59.900 — Aplican términos y condiciones — ¡Aprovecha las ofertas de la semana!</font>
+    </marquee>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <hr>
+  <table width="100%" cellpadding="10" cellspacing="0" border="0" bgcolor="#EEEEEE">
+    <tr valign="top">
+      <td width="20%">
+        <b>Acerca de</b><br>
+        <a href="/institucional/sobre-mercadolibre">MercadoLibre</a><br>
+        <a href="/institucional/inversores">Investor relations</a><br>
+        <a href="/institucional/tendencias">Tendencias</a><br>
+        <a href="/institucional/sustentabilidad">Sustentabilidad</a><br>
+        <a href="/institucional/blog">Blog</a>
+      </td>
+      <td width="20%">
+        <b>Otros sitios</b><br>
+        <a href="/developers">Developers</a><br>
+        <a href="/mercado-pago">Mercado Pago</a><br>
+        <a href="/mercado-shops">Mercado Shops</a><br>
+        <a href="/mercado-ads">Mercado Ads</a><br>
+        <a href="/envios">Mercado Envíos</a>
+      </td>
+      <td width="20%">
+        <b>Ayuda</b><br>
+        <a href="/ayuda/comprar">Comprar</a><br>
+        <a href="/ayuda/vender">Vender</a><br>
+        <a href="/ayuda/resolucion-de-problemas">Resolución de problemas</a><br>
+        <a href="/ayuda/centro-seguridad">Centro de seguridad</a>
+      </td>
+      <td width="20%">
+        <b>Redes sociales</b><br>
+        <a href="https://facebook.com/mercadolibre">Facebook</a><br>
+        <a href="https://twitter.com/mercadolibre">Twitter</a><br>
+        <a href="https://instagram.com/mercadolibre">Instagram</a><br>
+        <a href="https://youtube.com/mercadolibre">YouTube</a>
+      </td>
+      <td width="20%">
+        <b>Suscríbete a nuestro newsletter</b>
+        <form action="/newsletter" method="post">
+          <label for="email-newsletter">Correo electrónico</label><br>
+          <input type="email" id="email-newsletter" name="email" placeholder="tuemail@correo.com" required>
+          <button type="submit">Suscribirme</button>
+        </form>
+      </td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <center>
+    <font size="1" color="#666666">
+      Copyright © 1999-2026 MercadoLibre S.R.L. (clon estructural con fines educativos, sin afiliación oficial).<br>
+      CL 93 # 19-58, Bogotá, Colombia.
+    </font>
+  </center>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercado Libre - Clon Semántico HTML Puro</title>
+</head>
+<body bgcolor="#ebebeb" text="#333333" topmargin="0" leftmargin="0" marginheight="0" marginwidth="0">
+
+    <!-- CABECERA PRINCIPAL -->
+    <header>
+        <table width="100%" bgcolor="#fff159" cellpadding="10" border="0" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <table width="1200" border="0" cellpadding="5" cellspacing="0">
+                        <!-- Fila 1: Logo, Buscador, Promoción -->
+                        <tr>
+                            <td width="20%" valign="middle">
+                                <h1><font size="5" face="Arial" color="#000000"><b>Mercado Libre</b></font></h1>
+                            </td>
+                            <td width="50%" valign="middle">
+                                <form action="/buscar" method="GET">
+                                    <table width="100%" bgcolor="#ffffff" cellpadding="5" cellspacing="0" border="1" bordercolor="#ffffff">
+                                        <tr>
+                                            <td width="90%">
+                                                <input type="text" name="q" size="70" placeholder="Buscar productos, marcas y más..." required>
+                                            </td>
+                                            <td width="10%" align="center" bgcolor="#ffffff">
+                                                <button type="submit"><font face="Arial">🔍</font></button>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </form>
+                            </td>
+                            <td width="30%" align="right" valign="middle">
+                                <font size="2" face="Arial"><b>Suscríbete al nivel 6 por $ 17.900</b></font>
+                            </td>
+                        </tr>
+                        <!-- Fila 2: Envío, Navegación Principal, Cuenta -->
+                        <tr>
+                            <td valign="top">
+                                <font size="2" face="Arial">
+                                    <small>Ingresa tu</small><br>
+                                    <b>📍 domicilio</b>
+                                </font>
+                            </td>
+                            <td valign="bottom">
+                                <nav>
+                                    <font size="2" face="Arial">
+                                        <a href="#categorias"><font color="#333333">Categorías</font></a> &nbsp;&nbsp;
+                                        <a href="#ofertas"><font color="#333333">Ofertas</font></a> &nbsp;&nbsp;
+                                        <a href="#historial"><font color="#333333">Historial</font></a> &nbsp;&nbsp;
+                                        <a href="#supermercado"><font color="#333333">Supermercado</font></a> &nbsp;&nbsp;
+                                        <a href="#moda"><font color="#333333">Moda</font></a> &nbsp;&nbsp;
+                                        <a href="#vender"><font color="#333333">Vender</font></a> &nbsp;&nbsp;
+                                        <a href="#ayuda"><font color="#333333">Ayuda / PQR</font></a>
+                                    </font>
+                                </nav>
+                            </td>
+                            <td align="right" valign="bottom">
+                                <nav>
+                                    <font size="2" face="Arial">
+                                        <a href="#registro"><font color="#333333">Crea tu cuenta</font></a> &nbsp;&nbsp;
+                                        <a href="#login"><font color="#333333">Ingresa</font></a> &nbsp;&nbsp;
+                                        <a href="#compras"><font color="#333333">Mis compras</font></a> &nbsp;&nbsp;
+                                        <a href="#carrito"><font color="#333333">🛒</font></a>
+                                    </font>
+                                </nav>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+        <br>
+        <center>
+            
+            <!-- SECCIÓN: Banner Hero -->
+            <section>
+                <table width="1200" bgcolor="#001F4E" height="280" cellpadding="20" border="0" cellspacing="0">
+                    <tr>
+                        <td align="center" valign="middle">
+                            <h2><font color="#ffffff" face="Arial" size="6">¡LAS MEJORES OFERTAS ESTÁN AQUÍ!</font></h2>
+                            <h3><font color="#ffffff" face="Arial">Hasta 50% OFF y cuotas sin interés</font></h3>
+                            <button><font face="Arial" size="3"><b>Comprar ahora</b></font></button>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <br>
+
+            <!-- SECCIÓN: Métodos de pago y beneficios -->
+            <section>
+                <table width="1200" bgcolor="#ffffff" cellpadding="15" border="0" cellspacing="0">
+                    <tr>
+                        <td width="33%" valign="top">
+                            <table border="0">
+                                <tr>
+                                    <td valign="top"><font size="5">💳</font></td>
+                                    <td>
+                                        <font face="Arial" size="3"><b>Paga cómodo y seguro</b></font><br>
+                                        <font face="Arial" size="2" color="#666666">Con Mercado Pago</font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="33%" valign="top">
+                            <table border="0">
+                                <tr>
+                                    <td valign="top"><font size="5">🚚</font></td>
+                                    <td>
+                                        <font face="Arial" size="3"><b>Envío gratis desde $ 90.000</b></font><br>
+                                        <font face="Arial" size="2" color="#666666">Solo por estar registrado</font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td width="33%" valign="top">
+                            <table border="0">
+                                <tr>
+                                    <td valign="top"><font size="5">🛡️</font></td>
+                                    <td>
+                                        <font face="Arial" size="3"><b>Seguridad, de principio a fin</b></font><br>
+                                        <font face="Arial" size="2" color="#666666">¿No te gusta? Devuélvelo sin costo</font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <br><br>
+
+            <!-- SECCIÓN: Grilla de Ofertas -->
+            <section>
+                <table width="1200" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td>
+                            <h2><font face="Arial" color="#666666">Basado en tu última visita</font></h2>
+                            
+                            <table width="100%" border="0" cellpadding="5" cellspacing="10">
+                                <tr>
+                                    <!-- Producto 1 -->
+                                    <td width="25%" bgcolor="#ffffff" valign="top">
+                                        <article>
+                                            <table width="100%" border="0" cellpadding="15">
+                                                <tr><td align="center" height="180" bgcolor="#f9f9f9"><em><font color="#cccccc" face="Arial">[Imagen Celular]</font></em></td></tr>
+                                                <tr>
+                                                    <td>
+                                                        <h2><font face="Arial" size="5">$ 1.250.000</font></h2>
+                                                        <font face="Arial" size="2" color="#00a650"><b>Llega gratis mañana</b></font><br><br>
+                                                        <font face="Arial" size="2" color="#333333">Samsung Galaxy S23 256GB Color Negro Phantom</font>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </article>
+                                    </td>
+                                    <!-- Producto 2 -->
+                                    <td width="25%" bgcolor="#ffffff" valign="top">
+                                        <article>
+                                            <table width="100%" border="0" cellpadding="15">
+                                                <tr><td align="center" height="180" bgcolor="#f9f9f9"><em><font color="#cccccc" face="Arial">[Imagen Audífonos]</font></em></td></tr>
+                                                <tr>
+                                                    <td>
+                                                        <h2><font face="Arial" size="5">$ 299.900</font></h2>
+                                                        <font face="Arial" size="2" color="#00a650"><b>Llega gratis mañana</b></font><br><br>
+                                                        <font face="Arial" size="2" color="#333333">Audífonos Inalámbricos Sony WH-CH520</font>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </article>
+                                    </td>
+                                    <!-- Producto 3 -->
+                                    <td width="25%" bgcolor="#ffffff" valign="top">
+                                        <article>
+                                            <table width="100%" border="0" cellpadding="15">
+                                                <tr><td align="center" height="180" bgcolor="#f9f9f9"><em><font color="#cccccc" face="Arial">[Imagen Zapatillas]</font></em></td></tr>
+                                                <tr>
+                                                    <td>
+                                                        <h2><font face="Arial" size="5">$ 180.000</font></h2>
+                                                        <font face="Arial" size="2" color="#00a650"><b>Envío gratis</b></font><br><br>
+                                                        <font face="Arial" size="2" color="#333333">Tenis Nike Revolution 6 Hombre Correr</font>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </article>
+                                    </td>
+                                    <!-- Producto 4 -->
+                                    <td width="25%" bgcolor="#ffffff" valign="top">
+                                        <article>
+                                            <table width="100%" border="0" cellpadding="15">
+                                                <tr><td align="center" height="180" bgcolor="#f9f9f9"><em><font color="#cccccc" face="Arial">[Imagen TV]</font></em></td></tr>
+                                                <tr>
+                                                    <td>
+                                                        <h2><font face="Arial" size="5">$ 1.850.000</font></h2>
+                                                        <font face="Arial" size="2" color="#00a650"><b>Envío gratis</b></font><br><br>
+                                                        <font face="Arial" size="2" color="#333333">Smart TV LG 55 Pulgadas 4K UHD</font>
+                                                    </td>
+                                                </tr>
+                                            </table>
+                                        </article>
+                                    </td>
+                                </tr>
+                            </table>
+
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <br><br>
+
+            <!-- SECCIÓN: Categorías Populares -->
+            <section>
+                <table width="1200" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td>
+                            <h2><font face="Arial" color="#666666">Categorías populares</font></h2>
+                            <!-- Utilizamos un borde para simular la grilla de categorías -->
+                            <table width="100%" border="1" bordercolor="#e6e6e6" cellpadding="30" cellspacing="0" bgcolor="#ffffff">
+                                <tr>
+                                    <td align="center" width="20%">
+                                        <font size="6">🚗</font><br><br>
+                                        <font face="Arial" size="2"><b>Carros, Motos y Otros</b></font>
+                                    </td>
+                                    <td align="center" width="20%">
+                                        <font size="6">💻</font><br><br>
+                                        <font face="Arial" size="2"><b>Computación</b></font>
+                                    </td>
+                                    <td align="center" width="20%">
+                                        <font size="6">👕</font><br><br>
+                                        <font face="Arial" size="2"><b>Ropa y Accesorios</b></font>
+                                    </td>
+                                    <td align="center" width="20%">
+                                        <font size="6">🛋️</font><br><br>
+                                        <font face="Arial" size="2"><b>Hogar y Muebles</b></font>
+                                    </td>
+                                    <td align="center" width="20%">
+                                        <font size="6">⚽</font><br><br>
+                                        <font face="Arial" size="2"><b>Deportes y Fitness</b></font>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+            </section>
+            <br><br><br>
+
+        </center>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <table width="100%" bgcolor="#ffffff" cellpadding="30" border="0" cellspacing="0">
+            <tr>
+                <td align="center">
+                    <table width="1200" border="0" cellpadding="5" cellspacing="0">
+                        <!-- Enlaces Legales -->
+                        <tr>
+                            <td align="left">
+                                <font face="Arial" size="2">
+                                    <a href="#trabajo"><font color="#333333">Trabaja con nosotros</font></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a href="#terminos"><font color="#333333">Términos y condiciones</font></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a href="#privacidad"><font color="#333333">Cómo cuidamos tu privacidad</font></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a href="#accesibilidad"><font color="#333333">Accesibilidad</font></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a href="#ayuda"><font color="#333333">Ayuda / PQR</font></a> &nbsp;&nbsp;|&nbsp;&nbsp;
+                                    <a href="#sic"><font color="#333333">www.sic.gov.co</font></a>
+                                </font>
+                            </td>
+                        </tr>
+                        <!-- Copyright y Dirección -->
+                        <tr>
+                            <td align="left">
+                                <br>
+                                <font face="Arial" size="2" color="#999999">
+                                    Copyright © 1999-2026 MercadoLibre Colombia LTDA.<br>
+                                    Carrera 17 Numero 93 - 09 Piso 3, Bogotá D.C., Colombia
+                                </font>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </footer>
+
+</body>
+</html>
