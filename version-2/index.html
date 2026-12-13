@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Página inicial de tienda en línea hecha con HTML5 y CSS.">
+  <title>Mercado Clon - Compra y vende en línea</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menú">
+    <div class="header-top container">
+      <label for="menu-toggle" class="hamburger" aria-hidden="true">☰</label>
+      <a href="#" class="logo" aria-label="Inicio">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">mercado<br>clon</span>
+      </a>
+      <form class="search" action="#" role="search">
+        <label for="q" class="sr-only">Buscar productos, marcas y más</label>
+        <input id="q" type="search" placeholder="Buscar productos, marcas y más…">
+        <button type="submit">Buscar</button>
+      </form>
+      <a href="#promo" class="promo-banner">
+        <strong>Disfruta 6 meses de streaming</strong>
+        <span>Con tu suscripción</span>
+      </a>
+    </div>
+    <div class="header-bottom container">
+      <a href="#" class="location"><span>Enviar a <b>Ciudad Ejemplo</b></span></a>
+      <nav class="main-nav" aria-label="Principal">
+        <ul>
+          <li><a href="#categorias">Categorías</a></li>
+          <li><a href="#ofertas">Ofertas</a></li>
+          <li><a href="#cupones">Cupones</a></li>
+          <li><a href="#supermercado">Supermercado</a></li>
+          <li><a href="#moda">Moda</a></li>
+          <li><a href="#vender">Vender</a></li>
+          <li><a href="#ayuda">Ayuda</a></li>
+        </ul>
+      </nav>
+      <ul class="user-nav">
+        <li><a href="#">Crea tu cuenta</a></li>
+        <li><a href="#">Ingresa</a></li>
+        <li><a href="#">Mis compras</a></li>
+        <li><a href="#">Carrito (0)</a></li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Promociones destacadas">
+      <input type="radio" name="slide" id="s1" checked>
+      <input type="radio" name="slide" id="s2">
+      <input type="radio" name="slide" id="s3">
+      <div class="slides">
+        <article class="slide slide-1">
+          <div class="container slide-content">
+            <h1>Ofertas de la semana</h1>
+            <p>Hasta 40% OFF en tecnología</p>
+            <a class="btn" href="#ofertas">Ver ofertas</a>
+          </div>
+        </article>
+        <article class="slide slide-2">
+          <div class="container slide-content">
+            <h2>Envío gratis</h2>
+            <p>En miles de productos seleccionados</p>
+            <a class="btn" href="#envios">Conocer más</a>
+          </div>
+        </article>
+        <article class="slide slide-3">
+          <div class="container slide-content">
+            <h2>Hogar y jardín</h2>
+            <p>Renueva tus espacios en hasta 12 cuotas</p>
+            <a class="btn" href="#hogar">Descubrir</a>
+          </div>
+        </article>
+      </div>
+      <div class="dots">
+        <label for="s1" aria-label="Diapositiva 1"></label>
+        <label for="s2" aria-label="Diapositiva 2"></label>
+        <label for="s3" aria-label="Diapositiva 3"></label>
+      </div>
+    </section>
+    <div class="container page">
+      <section class="perks" aria-label="Beneficios">
+        <a class="perk" href="#pagos"><span class="ico i1" aria-hidden="true"></span><div><b>Elige cómo pagar</b><small>Tarjeta, efectivo o transferencia</small></div></a>
+        <a class="perk" href="#envios"><span class="ico i2" aria-hidden="true"></span><div><b>Envío gratis</b><small>Desde un monto mínimo</small></div></a>
+        <a class="perk" href="#seguridad"><span class="ico i3" aria-hidden="true"></span><div><b>Seguridad</b><small>Compra protegida de principio a fin</small></div></a>
+        <a class="perk" href="#cuotas"><span class="ico i4" aria-hidden="true"></span><div><b>Hasta 12 cuotas</b><small>Sin interés en productos seleccionados</small></div></a>
+      </section>
+      <section id="ofertas" class="block">
+        <header class="block-head">
+          <h2>Ofertas del día</h2>
+          <a href="#ofertas">Ver todas</a>
+        </header>
+        <ul class="cards">
+          <li class="card">
+            <a href="#p1">
+              <div class="thumb t1">Audio</div>
+              <div class="info">
+                <span class="old">$ 199.900</span>
+                <span class="price">$ 149.900 <em>25% OFF</em></span>
+                <span class="ship">Llega gratis mañana</span>
+                <h3>Audífonos inalámbricos Modelo A</h3>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="#p2">
+              <div class="thumb t2">Relojes</div>
+              <div class="info">
+                <span class="old">$ 320.000</span>
+                <span class="price">$ 239.000 <em>25% OFF</em></span>
+                <span class="ship">Envío gratis</span>
+                <h3>Reloj inteligente Serie 5</h3>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="#p3">
+              <div class="thumb t3">Celulares</div>
+              <div class="info">
+                <span class="old">$ 1.450.000</span>
+                <span class="price">$ 1.199.000 <em>17% OFF</em></span>
+                <span class="ship">Hasta 12 cuotas</span>
+                <h3>Smartphone Ejemplo 128 GB</h3>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="#p4">
+              <div class="thumb t4">Cocina</div>
+              <div class="info">
+                <span class="old">$ 89.900</span>
+                <span class="price">$ 64.900 <em>28% OFF</em></span>
+                <span class="ship">Llega gratis mañana</span>
+                <h3>Cafetera de goteo 12 tazas</h3>
+              </div>
+            </a>
+          </li>
+          <li class="card">
+            <a href="#p5">
+              <div class="thumb t5">Viajes</div>
+              <div class="info">
+                <span class="old">$ 129.900</span>
+                <span class="price">$ 94.900 <em>27% OFF</em></span>
+                <span class="ship">Envío gratis</span>
+                <h3>Morral impermeable 25 L</h3>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </section>
+      <section id="promo" class="promo-wide">
+        <div>
+          <h2>Cupones de bienvenida</h2>
+          <p>Usa el código <code>DEMO-0000</code></p>
+        </div>
+        <a class="btn btn-dark" href="#cupones">Ver cupones</a>
+      </section>
+      <section id="categorias" class="block">
+        <header class="block-head"><h2>Categorías populares</h2></header>
+        <ul class="cats">
+          <li><a href="#c1">Tecnología</a></li>
+          <li><a href="#c2">Hogar</a></li>
+          <li><a href="#c3">Moda</a></li>
+          <li><a href="#c4">Vehículos</a></li>
+          <li><a href="#c5">Deportes</a></li>
+          <li><a href="#c6">Juguetes</a></li>
+          <li><a href="#c7">Supermercado</a></li>
+          <li><a href="#c8">Herramientas</a></li>
+        </ul>
+      </section>
+      <section id="moda" class="block">
+        <header class="block-head">
+          <h2>Inspirado en tu última visita</h2>
+          <a href="#moda">Ver historial</a>
+        </header>
+        <ul class="cards">
+          <li class="card"><a href="#p6"><div class="thumb t6">Calzado</div><div class="info"><span class="price">$ 179.900</span><span class="ship">Envío gratis</span><h3>Zapatillas running unisex</h3></div></a></li>
+          <li class="card"><a href="#p7"><div class="thumb t7">Portátiles</div><div class="info"><span class="price">$ 2.399.000</span><span class="ship">Hasta 12 cuotas</span><h3>Portátil 14" 8 GB / 256 GB</h3></div></a></li>
+          <li class="card"><a href="#p8"><div class="thumb t8">Oficina</div><div class="info"><span class="price">$ 349.000</span><span class="ship">Llega gratis mañana</span><h3>Silla ergonómica de oficina</h3></div></a></li>
+          <li class="card"><a href="#p9"><div class="thumb t9">Cámaras</div><div class="info"><span class="price">$ 899.000</span><span class="ship">Envío gratis</span><h3>Cámara digital compacta</h3></div></a></li>
+        </ul>
+      </section>
+      <section class="newsletter">
+        <h2>Recibe ofertas en tu bandeja</h2>
+        <form action="#" method="post">
+          <label for="mail" class="sr-only">Correo electrónico</label>
+          <input id="mail" type="email" placeholder="correo@ejemplo.test" required>
+          <button type="submit" class="btn btn-dark">Suscribirme</button>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <nav aria-label="Acerca de">
+        <h3>Acerca de</h3>
+        <ul><li><a href="#">Quiénes somos</a></li><li><a href="#">Trabaja con nosotros</a></li><li><a href="#">Prensa</a></li></ul>
+      </nav>
+      <nav aria-label="Ayuda">
+        <h3 id="ayuda">Ayuda</h3>
+        <ul><li><a href="#">Cómo comprar</a></li><li><a href="#">Devoluciones</a></li><li><a href="#">Centro de ayuda</a></li></ul>
+      </nav>
+      <nav aria-label="Vender">
+        <h3 id="vender">Vender</h3>
+        <ul><li><a href="#">Cómo vender</a></li><li><a href="#">Tarifas</a></li><li><a href="#">Envíos</a></li></ul>
+      </nav>
+      <nav aria-label="Legal">
+        <h3>Legal</h3>
+        <ul><li><a href="#">Términos y condiciones</a></li><li><a href="#">Privacidad</a></li><li><a href="#">Accesibilidad</a></li></ul>
+      </nav>
+    </div>
+    <p class="legal container">
+      Proyecto académico - Electiva Desarrollo de Aplicaciones Web. Sin afiliación con ninguna marca real.
+      Productos, precios y textos son datos de prueba.
+    </p>
+  </footer>
+</body>
+</html>
